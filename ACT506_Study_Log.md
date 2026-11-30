@@ -1,5 +1,7 @@
 # ACT506 Managerial Finance 期末复习知识图谱与学习记录
 
+> **跨科总调度表**：开场拉取或收尾同步本记录时，顺带用 `gh api` 读取并更新 `ashiyachion/macc-exam-hub` 的 `TODAY_QUEUE.md`（提醒今日其他科目 `[课/考]`/`[温故]`/`[主攻]`，并在完工后打勾 `[x]`）。
+
 - **课程名称**：ACT506 Managerial Finance（Lingnan University, Master of Accountancy）
 - **已核对期末考试范围**：**仅考期中后 7 章（Ch 13, 16, 17, 18, 20, 23, 28）**；不考期中已测的 Ch 01–09（仅自然复用已掌握的 PV 折现与 EAR 复利工具）。
 - **核心资料**：[Course Syllabus](file:///Users/ashiyachion/Downloads/506midtrem/ACT506%20Managerial%20Finance_Course%20Syllabus%202026-27%20(20260325)%20(1)-2.pdf)、Ch 13/16/17/18/20/23/28 讲义、[Exercises 3](file:///Users/ashiyachion/Downloads/506midtrem/ACT506%20Exercises%203%20questions%202026-2.docx)
