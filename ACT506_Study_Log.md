@@ -3,11 +3,11 @@
 > **跨科总调度表**：开场拉取或收尾同步本记录时，顺带用 `gh api` 读取并更新 `ashiyachion/macc-exam-hub` 的 `TODAY_QUEUE.md`（提醒今日其他科目 `[课/考]`/`[温故]`/`[主攻]`，并在完工后打勾 `[x]`）。
 
 - **课程名称**：ACT506 Managerial Finance（Lingnan University, Master of Accountancy）
-- **已核对期末考试范围**：**仅考期中后 7 章（Ch 13, 16, 17, 18, 20, 23, 28）**；不考期中已测的 Ch 01–09（仅自然复用已掌握的 PV 折现与 EAR 复利工具）。
+- **已核对期末考试范围**：**开卷考试（Open Book）；仅考期中后 7 章（Ch 13, 16, 17, 18, 20, 23, 28）**；不考期中已测的 Ch 01–09（仅自然复用已掌握的 PV 折现与 EAR 复利工具）。
 - **核心资料**：[Course Syllabus](file:///Users/ashiyachion/Downloads/506midtrem/ACT506%20Managerial%20Finance_Course%20Syllabus%202026-27%20(20260325)%20(1)-2.pdf)、Ch 13/16/17/18/20/23/28 讲义、[Exercises 3](file:///Users/ashiyachion/Downloads/506midtrem/ACT506%20Exercises%203%20questions%202026-2.docx)
-- **当前学习阶段**：`Teach` 收尾（仅余 Ch 28 三个 `Gap` 节点）-> 即将转入 `Practice`（Ch 13–28 脱标签混排模拟冲刺）
+- **当前学习阶段**：`Practice`（Ch 13–28 全 7 章教学与原子命题清零完成，转入 Stage 4 脱标签混排模拟冲刺）
 - **交互协议（LearnHarness 模式）**：中文精讲 + 标准英文出题；每题附 **答案 + 自信度（1–5 分）+ 一句话推理**；`Gap`/`Shaky` 节点须通过靶向微测方可标为 `Verified`
-- **最近更新时间**：2026-11-25 15:07
+- **最近更新时间**：2026-12-02 15:27
 
 ---
 
@@ -19,7 +19,7 @@
 | 第一关 | Ch 13: Return, Risk, and the Security Market Line | 已通过 | 2026-11-16 | 5 道主测验题及靶向加固全部通过 |
 | 第二关 | Ch 16 & 17: Capital Structure & Dividend Policy | 已通过 | 2026-11-20 | 5 道主测验题及全部靶向纠偏通过 |
 | 第三关 | Ch 18 & 20: Short-Term Finance, Credit & Inventory | 已通过 | 2026-11-24 | 5 道主测验题及靶向纠偏全部通过 |
-| 第四关 | Ch 23 & 28: Risk Management & Sustainable Finance | 进行中（95%） | 2026-11-25 | Ch 23 已通关；Ch 28 选择题全对，待清零 Mini-Check 4 |
+| 第四关 | Ch 23 & 28: Risk Management & Sustainable Finance | 已通过 | 2026-12-02 | Ch 23 已通关；Ch 28 Mini-Check 4 清零（P28.2–P28.4 全部 Verified） |
 | 第五关 | Stage 4 Practice: Ch 13–28 脱标签混排模拟冲刺 | 待开始 | — | 无章节提示全真演练 + 实体计算器完整出数 |
 
 ---
@@ -70,9 +70,9 @@
 | P23.3 | Ch 23 | Long（买方，涨价盈利）vs Short（卖方，跌价盈利）；采购方怕涨价做多（航司/咖啡链），销售方怕跌价做空（农场主/矿企）。 | P23.2 | `Verified` | Q1 第 2 题与 Q3 方向全部一次正确 |
 | P23.4 | Ch 23 | 对冲结果三句英文模板（涨价时一边盈一边亏、跌价时反向相抵、总体风险降低）；对冲通常不能完全消除全部风险。 | P23.3 | `Shaky` | 知道无法完全消除风险，但三句英文论述模板尚未独立复写，需在 Stage 4 实操 |
 | P28.1 | Ch 28 | 短期主义弊端（泡沫、金融不稳定、忽视创新与 ESG）；传统投资更易受短期主义影响；ESG 考量 risk/return/impact 且无全球统一标准；UN PRI。 | None | `Verified` | Q1 第 3 题与 Q4(b) 3 道选择题全对 |
-| P28.2 | Ch 28 | 传统会计只看 Profit；三重底线 TBL 扩展为 3Ps：People (Social)、Planet (Environmental)、Profit (Governance) 及对应 SDGs。 | None | `Gap` | Q4(a) 表示不清楚，待通过 Mini-Check 4 主动回忆检验 |
-| P28.3 | Ch 28 | ICMA 绿色债券原则（GBP）四大准则：Use of Proceeds、Process for Project Evaluation and Selection、Management of Proceeds、Reporting。 | None | `Gap` | Q4(c)1 表示不清楚，待通过 Mini-Check 4 主动回忆检验 |
-| P28.4 | Ch 28 | Green Bonds 资金专款专用（`ring-fenced`）；SLBs 资金不限定用途（`NOT ring-fenced`），未达标通常付更高票息（`higher coupon`）。 | P28.3 | `Gap` | Q1 第 4 题初错，Mini-Check 1 判断过关但 Q4(c)2 主动回忆尚未过关，待 Mini-Check 4 验收 |
+| P28.2 | Ch 28 | 传统会计只看 Profit（Slide 7）；三重底线 TBL 扩展为 3Ps：People (Social)、Planet (Environmental)、Profit (Governance) 及对应 SDGs（Slide 3–8）。 | None | `Verified` | 2026-12-02 Mini-Check 4 主动回忆通过；注意 `Planet` 拼写与课件对应关系（Slide 8） |
+| P28.3 | Ch 28 | ICMA 绿色债券原则（GBP）四大准则：Use of Proceeds、Process for Project Evaluation and Selection、Management of Proceeds、Reporting（Slide 18）。 | None | `Verified` | 2026-12-02 Mini-Check 4 四项英文原词完全准确匹配（Slide 18） |
+| P28.4 | Ch 28 | Green Bonds 资金专款专用（`ring-fenced`，Slide 17 & 20）；SLBs 资金不限定用途（`NOT ring-fenced` / general obligation bonds），未达标通常付更高票息（`higher coupon`，Slide 20）。 | P28.3 | `Verified` | 2026-12-02 Mini-Check 4 主动回忆通过（资金用途与 KPI/SPT 未达标财务惩罚机制准确；英文简答落词 `NOT ring-fenced` 与 `pay a higher coupon`） |
 
 ---
 
@@ -108,6 +108,9 @@
 - **阶段与内容**：完成 Ch 18 Q3、Ch 20 Q4–Q5 通关；推进 Ch 23 全部通关及 Ch 28 选择题；核对确认期末不考 Ch 01–09。
 - **诊断与推进**：修复补偿性余额除以 $1-c$、外汇“苹果标价法”（Mini-Check 2 4/4 秒杀）、SLB 不限定用途辨析；识别 Ch 28 主动回忆（`P28.2`–`P28.4`）为最后 3 个 `Gap` 节点。
 
-### Session 6：2026-11-25（14:52 – 进行中）
+### Session 6：2026-11-25（14:52 – 15:07）
 - **阶段与内容**：研究并蒸馏 `amosblomqvist/learnharness` 为全局技能 `~/.gemini/config/skills/learn-harness/`；将本文件升级为 LearnHarness 知识图谱与原子命题账本格式，剔除不考的 Ch 01–09。
-- **下次接续点**：按新协议（答案 + 自信度 1–5）清零 `P28.2`–`P28.4`（Mini-Check 4），随后开启 **Stage 4：Ch 13–28 脱标签混排模拟卷**。
+
+### Session 7：2026-12-02（15:04 – 15:27）
+- **阶段与内容**：跨设备完成 Ch 28 `Mini-Check 4` 验收，清零最后 3 个 `Gap` 节点（`P28.2` TBL 3Ps、`P28.3` ICMA GBP 四准则、`P28.4` Green Bonds vs SLBs），全部升级为 `Verified`；确认全部六科（含 ACT506）均为开卷考试，补充 Ch 28 讲义精确页码（Slide 6–8, 17, 18, 20）。
+- **下次接续点**：按总调度队列于 12-04 下课后开展 **Stage 4：Ch 13–28 脱标签混排快检**（重点复测 `P17.3`、`P20.4`、`P23.4` 英文简答得分关键词与 6 条反直觉清单）。
